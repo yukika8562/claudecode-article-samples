@@ -1,0 +1,14 @@
+{
+  "name": "claudecode-article-samples",
+  "description": "Sample plugins for Claude Code",
+  "owner": {
+    "name": "yukika8562"
+  },
+  "plugins": [
+    {
+      "name": "git-helper",
+      "source": "./plugins/git-helper",
+      "description": "git-commit support: Conventional Commits message draft and commit-time secret guard"
+    }
+  ]
+}

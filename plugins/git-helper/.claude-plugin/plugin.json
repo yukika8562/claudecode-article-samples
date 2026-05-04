@@ -1,0 +1,10 @@
+{
+  "name": "git-helper",
+  "description": "git-commit support: Conventional Commits message draft and commit-time secret guard",
+  "version": "0.1.0",
+  "author": {
+    "name": "yukika8562"
+  },
+  "repository": "https://github.com/yukika8562/claudecode-article-samples",
+  "license": "MIT"
+}
