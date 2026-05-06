@@ -10,7 +10,7 @@ Claude Code プラグインのサンプル置き場。
 ## 含まれるプラグイン
 
 - **git-helper**: git-commit 支援(Conventional Commits メッセージ案 + 機密ファイルブロック)
-  - 関連記事: (公開後にURL追記)
+  - 関連記事: https://zenn.dev/yukika/articles/20260506_claudecode_team_distribution_1_plugin
 
 ## インストール
 
